@@ -8,10 +8,25 @@ reason = "uuid 8.3.2 is internal to sequelize 6; the bug needs the buf argument,
 
 [[IgnoredVulns]]
 id = "GHSA-3g3m-2fjr-6pw4"
-ignoreUntil = 2026-12-15
+ignoreUntil = 2027-02-14
 reason = "glob 13 llega por @sentry/bundler-plugins, que solo se usa en build; el fix es glob 14 (major) y Sentry aun no lo adopta"
 
 [[IgnoredVulns]]
 id = "GHSA-g3hv-75wg-m249"
-ignoreUntil = 2026-12-15
+ignoreUntil = 2027-02-14
 reason = "minimatch 10 llega por nodemon (dev) y por glob de Sentry; el fix es minimatch 11 (major) y ninguno de los dos padres lo soporta aun"
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+ignoreUntil = 2027-02-14
+reason = "glob only runs in build, lint or test tooling with fixed patterns; fix needs a new major"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+ignoreUntil = 2027-02-14
+reason = "minimatch only runs in build, lint or test tooling with fixed patterns; fix needs a new major"
+
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+ignoreUntil = 2027-02-14
+reason = "glob only runs in build, lint or test tooling with fixed patterns; fix needs a new major"
