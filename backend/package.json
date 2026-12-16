@@ -14,7 +14,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@sentry/node": "^11.21.0",
+    "@sentry/node": "^11.24.0",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
     "dotenv": "^18.0.10",
@@ -22,7 +22,7 @@
     "express-rate-limit": "^8.7.5",
     "express-validator": "^7.2.0",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^9.11.2",
+    "mongoose": "^9.13.3",
     "morgan": "^1.10.0",
     "pg": "^8.23.1",
     "pg-hstore": "^2.3.4",
